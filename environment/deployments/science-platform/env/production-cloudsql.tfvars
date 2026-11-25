@@ -31,4 +31,4 @@ science_platform_insights_config            = {}
 tap_uploads_enabled = true
 
 # Increase this number to force Terraform to update the prod environment.
-# Serial: 17
+# Serial: 18
