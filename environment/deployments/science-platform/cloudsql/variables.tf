@@ -269,3 +269,9 @@ variable "tap_uploads_table_expiration_ms" {
   description = "Default expiration for tables in the tap_uploads dataset, in milliseconds"
   default     = 86400000
 }
+
+variable "bigquery_bi_engine_reservation_gb" {
+  type        = number
+  description = "Size in GiB of the BI Engine reservation in the US location for BigQuery TAP jobs, or 0 for no reservation"
+  default     = 0
+}
