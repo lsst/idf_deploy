@@ -51,3 +51,32 @@ resource "google_storage_bucket" "sso_ingest" {
     }
   }
 }
+
+# DiaSource Min SSP Export GCS Bucket, where the export-diasource-min-ssp
+# function writes the DiaSource columns that SSP needs after each promotion
+resource "google_storage_bucket" "diasource_min_ssp_export" {
+  name          = "ppdb-${var.environment}-diasource-min-ssp-export"
+  project       = local.project_id
+  location      = "US-CENTRAL1"
+  storage_class = var.diasource_min_ssp_export_gcs_storage_class
+  versioning {
+    enabled = var.diasource_min_ssp_export_gcs_versioning
+  }
+
+  # No soft delete, as BigQuery recommends for export buckets, since it can
+  # make an export's file rewrites fail. Otherwise every deleted export
+  # would also be kept and billed for the 7-day default.
+  soft_delete_policy {
+    retention_duration_seconds = 0
+  }
+
+  # Each export is the whole table, so old exports aren't kept.
+  lifecycle_rule {
+    condition {
+      age = var.diasource_min_ssp_export_gcs_retention_days
+    }
+    action {
+      type = "Delete"
+    }
+  }
+}
