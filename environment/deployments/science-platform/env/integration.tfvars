@@ -104,6 +104,7 @@ netapp_definitions = [
 # our standard APIs.
 activate_apis = [
   "bigquery.googleapis.com",
+  "bigqueryreservation.googleapis.com",
   "compute.googleapis.com",
   "container.googleapis.com",
   "containerfilesystem.googleapis.com",

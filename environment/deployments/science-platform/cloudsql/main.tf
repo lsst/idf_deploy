@@ -653,6 +653,14 @@ resource "google_bigquery_dataset_iam_member" "bigquery_kafka_tap_uploads_editor
   member     = module.service_accounts.service_accounts_map["bigquery-kafka"].member
 }
 
+resource "google_bigquery_bi_reservation" "tap" {
+  count = var.bigquery_bi_engine_reservation_gb > 0 ? 1 : 0
+
+  project  = var.project_id
+  location = "US"
+  size     = var.bigquery_bi_engine_reservation_gb * 1024 * 1024 * 1024
+}
+
 # Temporary storage for user tables uploaded to TAP services.
 module "tap_uploads_bucket" {
   source = "../../../../modules/bucket"
