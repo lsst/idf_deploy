@@ -27,9 +27,6 @@ science_platform_db_maintenance_window_hour = 22
 science_platform_backups_enabled            = true
 science_platform_insights_config            = {}
 
-# BI Engine reservation for BigQuery TAP jobs
-bigquery_bi_engine_reservation_gb = 1
-
 # BigQuery dataset for TAP table uploads
 tap_uploads_enabled = true
 
