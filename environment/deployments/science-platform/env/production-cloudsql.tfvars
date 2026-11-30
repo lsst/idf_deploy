@@ -30,5 +30,8 @@ science_platform_insights_config            = {}
 # BI Engine reservation for BigQuery TAP jobs
 bigquery_bi_engine_reservation_gb = 1
 
+# BigQuery dataset for TAP table uploads
+tap_uploads_enabled = true
+
 # Increase this number to force Terraform to update the prod environment.
 # Serial: 17
