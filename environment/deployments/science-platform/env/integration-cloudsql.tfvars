@@ -33,8 +33,5 @@ science_platform_insights_config            = {}
 # BigQuery dataset for TAP table uploads
 tap_uploads_enabled = true
 
-# BI Engine reservation for BigQuery TAP jobs
-bigquery_bi_engine_reservation_gb = 1
-
 # Increase this number to force Terraform to update the int environment.
 # Serial: 30
