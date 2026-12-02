@@ -128,13 +128,6 @@ variable "promote_chunks_cloud_run_ppdb_config_uri" {
   type        = string
 }
 
-variable "promote_chunks_cloud_run_ppdb_use_secret_manager" {
-  description = "Flag to use GCP Secret Manager"
-  default     = false
-  type        = bool
-
-}
-
 variable "promote_chunks_schedule" {
   description = "Cron time for Cloud Scheduler to schedule Promote Chunks to run"
   type        = string
