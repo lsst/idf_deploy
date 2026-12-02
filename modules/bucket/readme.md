@@ -59,6 +59,7 @@ No provider.
 | set\_admin\_roles | Grant roles/storage.objectAdmin role to admins and bucket\_admins. | `bool` | `false` | no |
 | set\_creator\_roles | Grant roles/storage.objectCreator role to creators and bucket\_creators. | `bool` | `false` | no |
 | set\_viewer\_roles | Grant roles/storage.objectViewer role to viewers and bucket\_viewers. | `bool` | `false` | no |
+| soft\_delete\_policy | Optional map of lowercase unprefixed name => soft delete policy. Set retention\_duration\_seconds to 0 to disable soft delete. | `map(any)` | `{}` | no |
 | storage\_class | Bucket storage class. Supported values include: STANDARD, MULTI\_REGIONAL, REGIONAL, NEARLINE, COLDLINE, ARCHIVE. | `string` | `"MULTI_REGIONAL"` | no |
 | suffix\_name | The suffix/ending name for the bucket. | `list(string)` | `[]` | no |
 | versioning | Optional map of lowercase unprefixed name => boolean, defaults to false. | `map` | `{}` | no |

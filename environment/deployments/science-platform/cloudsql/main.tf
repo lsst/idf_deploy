@@ -717,6 +717,10 @@ module "tap_results_bucket" {
   prefix_name   = "rubin-tap-results-${var.environment}"
   suffix_name   = ["us"]
 
+  soft_delete_policy = {
+    us = { retention_duration_seconds = 0 }
+  }
+
   lifecycle_rules = [
     {
       action = {
