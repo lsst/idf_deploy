@@ -202,10 +202,6 @@ resource "google_cloud_run_v2_job" "promote_chunks" {
           value = var.promote_chunks_cloud_run_ppdb_config_uri
         }
         env {
-          name  = "PPDB_USE_SECRET_MANAGER"
-          value = var.promote_chunks_cloud_run_ppdb_use_secret_manager
-        }
-        env {
           name  = "CLOUDSQL_ENABLED"
           value = "true"
         }
