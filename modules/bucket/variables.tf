@@ -105,6 +105,12 @@ variable "set_viewer_roles" {
   default     = false
 }
 
+variable "soft_delete_policy" {
+  description = "Optional map of lowercase unprefixed name => soft delete policy. Set retention_duration_seconds to 0 to disable soft delete."
+  type        = map(any)
+  default     = {}
+}
+
 variable "storage_class" {
   description = "Bucket storage class. Supported values include: STANDARD, MULTI_REGIONAL, REGIONAL, NEARLINE, COLDLINE, ARCHIVE."
   type        = string

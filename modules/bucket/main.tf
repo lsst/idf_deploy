@@ -21,6 +21,7 @@ module "gcs_bucket" {
   location             = var.location
   set_creator_roles    = var.set_creator_roles
   set_viewer_roles     = var.set_viewer_roles
+  soft_delete_policy   = var.soft_delete_policy
   storage_class        = var.storage_class
   viewers              = var.viewers
 }

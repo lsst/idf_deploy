@@ -275,3 +275,9 @@ variable "bigquery_bi_engine_reservation_gb" {
   description = "Size in GiB of the BI Engine reservation in the US location for BigQuery TAP jobs, or 0 for no reservation"
   default     = 0
 }
+
+variable "tap_results_max_age" {
+  type        = number
+  description = "Age of objects in days before deletion from the TAP results bucket (7 days by default)."
+  default     = 7
+}
