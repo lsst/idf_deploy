@@ -21,7 +21,7 @@ export_diasource_min_ssp_runtime = "python313"
 export_diasource_min_ssp_cloud_run_ppdb_config_uri = "gs://ppdb-prod-config/ppdb-prod_config.yaml"
 
 # GitHub CI
-create_gh_ci_sa = true
+create_gh_ci_sa = false
 
 # Remote state
 rsp_remote_state_env = "stable"
